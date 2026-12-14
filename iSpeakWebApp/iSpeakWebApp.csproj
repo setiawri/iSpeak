@@ -473,7 +473,6 @@
     <Content Include="Scripts\jquery-3.6.0.slim.min.map" />
     <Content Include="Scripts\jquery-3.6.0.min.map" />
     <Content Include="Views\Files\Index.cshtml" />
-    <Content Include="WebLive.config" />
     <Content Include="Views\Reports\IncomeStatement.cshtml" />
     <Content Include="Views\Articles\Article2022060101.cshtml" />
     <Content Include="Views\ClubSchedules\Create.cshtml" />
