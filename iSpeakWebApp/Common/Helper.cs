@@ -72,7 +72,7 @@ namespace iSpeakWebApp
 		//private const string USERID = "ispeak";
 
 		//jaringanhosting
-		private const string SERVERNAME_LIVE = "174.34.135.42,783"; // jaringanhosting
+		private const string SERVERNAME_LIVE = "174.34.135.42,783"; 
 		private const string DBNAME = "setiawri_iSpeakWeb";
 		private const string USERID = "setiawri_ispeak";
 

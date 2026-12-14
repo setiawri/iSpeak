@@ -2,8 +2,8 @@
     Layout = null;
     ViewBag.Title = "iSpeak Language Center";
 
-    iSpeakWebApp.Models.UserAccountRolesModel access = iSpeakWebApp.Controllers.UserAccountsController.getUserAccess(Session);
-    iSpeakWebApp.Models.SettingsModel settings = iSpeakWebApp.Controllers.SettingsController.get();
+    //iSpeakWebApp.Models.UserAccountRolesModel access = iSpeakWebApp.Controllers.UserAccountsController.getUserAccess(Session);
+    //iSpeakWebApp.Models.SettingsModel settings = iSpeakWebApp.Controllers.SettingsController.get();
 }
 
 <!doctype html>
@@ -47,16 +47,24 @@
             margin: auto;
         }
 
-            .multipleImageBox div {
-                vertical-align: middle;
-                display: table-cell;
-                padding: 0 5px;
-                text-align: center;
-            }
+        .multipleImageBox div {
+            vertical-align: middle;
+            display: table-cell;
+            padding: 0 5px;
+            text-align: center;
+        }
 
-                .multipleImageBox div img {
-                    max-width: 100%;
-                }
+        .multipleImageBox div img {
+            max-width: 100%;
+        }
+
+        .footer-contact a {
+            color: #5bc0de;
+        }
+
+        .footer-contact a:hover {
+            color: cornflowerblue;
+        }
     </style>
 
 </head>
@@ -76,21 +84,16 @@
         <div class="top-bar">
             <div class="container">
                 <div class="row">
-                    <div class="col-12">
-                        @*<a href="#" class=""><span class="mr-2 icon-envelope-open-o"></span> <span class="d-none d-md-inline-block">ispeak@gmail.com</span></a>
-                        <span class="mx-md-2 d-inline-block"></span>*@
+                    <div class="col-12 d-flex justify-content-center align-items-center">
                         <a href="#" class="">
                             <span class="mr-2 fa fa-whatsapp"></span>
-                            <span class="d-none d-md-inline-block">
-                                Paskal Hypersquare: 0821.3050.6011 • Sumbersari Junction: 0811.2233.1101 • Riau: 0811.2233.1106
-                            </span>
+                            <span>0823.1818.0905</span>
                         </a>
 
-                        <div class="float-right">
-                            @*<a href="http://www.ispeakgroup.com/" target="_blank" class=""><span class="mr-2 fa fa-globe"></span><span class="d-none d-md-inline-block">Website</span></a>
-                            <span class="mx-md-2 d-inline-block"></span>*@
-                            <a href="https://www.instagram.com/ispeak.id/" target="_blank" class=""><span class="mr-2 icon-instagram"></span><span class="d-none d-md-inline-block">ispeak.id</span></a>
-                        </div>
+                        <a href="https://www.instagram.com/ispeak.id/" target="_blank" class="ml-5">
+                            <span class="mr-2 icon-instagram"></span>
+                            <span>ispeak.id</span>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -120,7 +123,10 @@
             </div>
         </header>
 
-        @using (Html.BeginForm("LandingPage", "LandingPage", FormMethod.Post, new { @enctype = "multipart/form-data" }))
+
+        @*advertisement upload section*@
+
+        @*@using (Html.BeginForm("LandingPage", "LandingPage", FormMethod.Post, new { @enctype = "multipart/form-data" }))
         {
             @Html.AntiForgeryToken()
             if (access != null && access.LandingPageUpdate_Edit)
@@ -214,6 +220,7 @@
         }
 
         @{Html.RenderAction("Article2022060101", "Articles");}
+        *@
 
         <div class="ftco-blocks-cover-1">
             <div class="ftco-cover-1 overlay" style="background-image: url('@Url.Content("~/assets/img/landing_page.jpg")')">
@@ -289,58 +296,90 @@
                 <div class="row">
                     <div class="col-md-12">
                         <div class="row">
-                            <div class="col-md-4">
-                                <h2 class="footer-heading mb-4">Paskal Hypersquare</h2>
-                                <p>
+                            <div class="col-md-4 ml-auto footer-contact">
+                                <h2 class="footer-heading mb-4">Royal Kids Mekarwangi</h2>
+                                <p class="mb-1">
                                     <i class="icon-home mr-2"></i>
-                                    Jl. Pasir Kaliki No 23
-                                    <br /><span class="ml-4">Ruko Unit C38</span>
+                                    Jl. Mekar Sederhana No 16
+                                    <br /><span class="ml-4">Mekarwangi</span>
                                     <br /><span class="ml-4">Bandung</span>
                                 </p>
-                                <p><i class="fa fa-whatsapp mr-2"></i>0821.3050.6011</p>
-                                <p><i class="icon-instagram mr-2"></i>ispeak.id</p>
+                                <p class="mb-1"><a href="https://wa.me/6282318180905" target="_blank"><i class="fa fa-whatsapp mr-2"></i>0823.1818.0905</a></p>
+                                <p class="mb-1"><a href="https://www.instagram.com/royalkids.id" target="_blank"><i class="icon-instagram mr-2"></i>royalkids.id</a></p>
+                            </div>
+                            <div class="col-md-4 ml-auto footer-contact">
+                                <h2 class="footer-heading mb-4">Sumbersari</h2>
+                                <p class="mb-1">
+                                    <i class="icon-home mr-2"></i>
+                                    Yogya Sumbersari
+                                    <br /><span class="ml-4">Jl. Sumber Sari No 34 Lantai 3A</span>
+                                    <br /><span class="ml-4">Bandung</span>
+                                </p>
+                                <p class="mb-1"><a href="https://wa.me/081122331101" target="_blank"><i class="fa fa-whatsapp mr-2"></i>0811.2233.1101</a></p>
+                                <p class="mb-1"><a href="https://www.instagram.com/ispeak.sumbersari" target="_blank"><i class="icon-instagram mr-2"></i>ispeak.sumbersari</a></p>
+                            </div>
+                            <div class="col-md-4 ml-auto footer-contact">
+                                <h2 class="footer-heading mb-4">Mekarwangi</h2>
+                                <p class="mb-1">
+                                    <i class="icon-home mr-2"></i>
+                                    Jl. Mekar Laksana 2 no 30
+                                    <br /><span class="ml-4">Mekarwangi</span>
+                                    <br /><span class="ml-4">Bandung</span>
+                                </p>
+                                <p class="mb-1"><a href="https://wa.me/082260077505" target="_blank"><i class="fa fa-whatsapp mr-2"></i>0822.600.77.505</a></p>
+                                <p class="mb-1"><a href="https://www.instagram.com/ispeak.mekarwangi" target="_blank"><i class="icon-instagram mr-2"></i>ispeak.mekarwangi</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row my-3">
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-4 ml-auto footer-contact">
+                                <h2 class="footer-heading mb-4">Gading Serpong</h2>
+                                <p class="mb-1">
+                                    <i class="icon-home mr-2"></i>
+                                    Ruko Golden 8 Blok C7
+                                    <br /><span class="ml-4">Gading Serpong</span>
+                                    <br /><span class="ml-4">Tangerang</span>
+                                </p>
+                                <p class="mb-1"><a href="https://wa.me/085117168818" target="_blank"><i class="fa fa-whatsapp mr-2"></i>08511.716.8818</a></p>
+                                <p class="mb-1"><a href="https://www.instagram.com/ispeak.gadingserpong" target="_blank"><i class="icon-instagram mr-2"></i>ispeak.gadingserpong</a></p>
+                            </div>
+                            <div class="col-md-4 ml-auto footer-contact">
+                                <h2 class="footer-heading mb-4">Pakuwon City</h2>
+                                <p class="mb-1">
+                                    <i class="icon-home mr-2"></i>
+                                    San Antonio Shopping Street N1-55
+                                    <br /><span class="ml-4">Pakuwon City</span>
+                                    <br /><span class="ml-4">Surabaya</span>
+                                </p>
+                                <p class="mb-1"><i class="fa fa-whatsapp mr-2"><a href="https://wa.me/082257957989" target="_blank"></i>0822.579.579.89</a></p>
+                                <p class="mb-1"><i class="icon-instagram mr-2"><a href="https://www.instagram.com/ispeak.pakuwoncity" target="_blank"></i>ispeak.pakuwoncity</a></p>
                             </div>
                             <div class="col-md-4 ml-auto">
-                                <h2 class="footer-heading mb-4">Yogya Sumbersari</h2>
-                                <p>
-                                    <i class="icon-home mr-2"></i>
-                                    Jl. Sumber Sari No 34
-                                    <br /><span class="ml-4">Lantai 3A</span>
-                                    <br /><span class="ml-4">Bandung</span>
-                                </p>
-                                <p><i class="fa fa-whatsapp mr-2"></i>0811.2233.1101</p>
-                                <p><i class="icon-instagram mr-2"></i>ispeak.sumbersari</p>
-                            </div>
-                            <div class="col-md-4 ml-auto">
-                                <h2 class="footer-heading mb-4">Riau</h2>
-                                <p>
-                                    <i class="icon-home mr-2"></i>
-                                    Jl. Riau No 118
-                                    <br /><span class="ml-4">Masuk melalui Cup of Joy</span>
-                                    <br /><span class="ml-4">Bandung</span>
-                                </p>
-                                <p><i class="fa fa-whatsapp mr-2"></i>0811.2233.1106</p>
-                                <p><i class="icon-instagram mr-2"></i>ispeak.riau</p>
                             </div>
                         </div>
                     </div>
                     @*<div class="col-md-4 ml-auto">
-                        <div class="mb-5">
-                            <h2 class="footer-heading mb-4">Subscribe to Newsletter</h2>
-                            <div class="input-group mb-3">
-                                <input type="text" class="form-control border-secondary text-white bg-transparent" placeholder="Enter Email" aria-label="Enter Email" aria-describedby="button-addon2">
-                                <div class="input-group-append">
-                                    <button class="btn btn-primary text-white" type="button" id="button-addon2">Subscribe</button>
-                                </div>
-                            </div>
+                <div class="mb-5">
+                    <h2 class="footer-heading mb-4">Subscribe to Newsletter</h2>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control border-secondary text-white bg-transparent" placeholder="Enter Email" aria-label="Enter Email" aria-describedby="button-addon2">
+                        <div class="input-group-append">
+                            <button class="btn btn-primary text-white" type="button" id="button-addon2">Subscribe</button>
                         </div>
+                    </div>
+                </div>
 
-                        <h2 class="footer-heading mb-4">Follow Us</h2>
-                        <a href="#about-section" class="smoothscroll pl-0 pr-3"><span class="icon-facebook"></span></a>
-                        <a href="#" class="pl-3 pr-3"><span class="icon-twitter"></span></a>
-                        <a href="#" class="pl-3 pr-3"><span class="icon-instagram"></span></a>
-                        <a href="#" class="pl-3 pr-3"><span class="icon-linkedin"></span></a>
-                    </div>*@
+                <h2 class="footer-heading mb-4">Follow Us</h2>
+                <a href="#about-section" class="smoothscroll pl-0 pr-3"><span class="icon-facebook"></span></a>
+                <a href="#" class="pl-3 pr-3"><span class="icon-twitter"></span></a>
+                <a href="#" class="pl-3 pr-3"><span class="icon-instagram"></span></a>
+                <a href="#" class="pl-3 pr-3"><span class="icon-linkedin"></span></a>
+            </div>*@
                 </div>
                 <div class="row pt-5 mt-5 text-center">
                     <div class="col-md-12">

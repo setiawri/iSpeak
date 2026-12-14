@@ -22,7 +22,7 @@ namespace iSpeakWebApp.Controllers
         {
             if (Server.MachineName == Helper.DEVCOMPUTERNAME)
             {
-                return RedirectToAction(nameof(HomeController.Index), "Home");
+                //return RedirectToAction(nameof(HomeController.Index), "Home");
             }
 
             return View();
